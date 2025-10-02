@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Natasha Mutiara Putri</title>
+  <style>
+    :root {
+      --pastel-yellow: #fff7c2; /* kuning pastel */
+      --yellow-dark: #ffe985;
+      --text-dark: #2b2b2b;
+      --text-light: #555;
+      --white: #fff;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, var(--pastel-yellow), #ffffff);
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      max-width: 380px;
+      width: 100%;
+      text-align: center;
+      padding: 30px 30px 50px;
+      animation: fadeIn 1s ease-in-out;
+      position: relative;
+      overflow: hidden;
+    }
+
+    h1 {
+      margin: 0 0 15px;
+      font-size: 26px;
+      color: var(--text-dark);
+    }
+
+    /* Foto profil kosong */
+    .avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin: 0 auto 20px;
+      border: 5px dashed var(--pastel-yellow);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: var(--text-light);
+    }
+
+    /* Info Hobi & Cita-cita */
+    .info {
+      text-align: left;
+      margin: 0 auto 15px;
+      max-width: 280px;
+    }
+    .info p {
+      margin: 6px 0;
+      font-size: 14px;
+      color: var(--text-dark);
+    }
+    .info span {
+      font-weight: bold;
+      color: var(--text-light);
+    }
+
+    /* Tanggal lahir & umur pindah ke bawah hobi */
+    .bio-info {
+      margin: 15px auto 20px;
+      text-align: left;
+      max-width: 280px;
+    }
+    .bio-info p {
+      margin: 5px 0;
+      font-size: 14px;
+      color: var(--text-dark);
+    }
+    .bio-info span {
+      font-weight: bold;
+      color: var(--text-light);
+    }
+
+    /* Tombol */
+    .btn {
+      display: inline-block;
+      background: var(--yellow-dark);
+      padding: 10px 20px;
+      border-radius: 30px;
+      text-decoration: none;
+      color: var(--text-dark);
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: var(--pastel-yellow);
+      transform: scale(1.05);
+    }
+
+    /* Running text */
+    .running-text {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: var(--pastel-yellow);
+      padding: 8px 0;
+      overflow: hidden;
+      border-radius: 0 0 20px 20px;
+    }
+
+    .running-text p {
+      display: inline-block;
+      padding-left: 100%;
+      white-space: nowrap;
+      animation: marquee 12s linear infinite;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+
+    @keyframes marquee {
+      from { transform: translateX(0%); }
+      to { transform: translateX(-100%); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Natasha Mutiara Putri</h1>
+    <div class="avatar">Foto Profil</div>
+
+    <!-- Hobi & cita-cita -->
+    <div class="info">
+      <p><span>Hobi:</span> Menulis ✍</p>
+      <p><span>Cita-cita:</span> Jurnalis 📰</p>
+    </div>
+
+    <!-- Tanggal lahir & umur pindah ke bawah -->
+    <div class="bio-info">
+      <p><span>Tanggal Lahir:</span> Pekanbaru, 28 Oktober 2008 🎂</p>
+      <p><span>Umur:</span> 16 Tahun 🎉</p>
+    </div>
+
+    <a class="btn" href="https://www.instagram.com/namtersha?igsh=OTFlaDhiN3V1ZWNj&utm_source=qr" target="_blank">📷 Instagram</a>
+
+    <div class="running-text">
+      <p>✨welcome  to my  profile!✨</p>
+    </div>
+  </div>
+</body>
+</html>
